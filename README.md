@@ -78,7 +78,7 @@ git clone https://github.com/dhruv-deb/SubTracker-Frontend.git
 
 ## 2. Backend Setup
 
-Repository: (https://github.com/dhruv-deb/subscription-tracker-API.git)
+Repository: (https://github.com/thatg33kyguy/subscription-tracker-API-backend)
 
  Navigate to the backend directory and install dependencies:
 ```bash
